@@ -1,0 +1,40 @@
+{
+  "Height": {
+    "$type": "number",
+    "$value": "{Height.height-S}"
+  },
+  "Font": {
+    "$type": "number",
+    "$value": "{Font.font-XS}"
+  },
+  "Icon": {
+    "$type": "number",
+    "$value": "{Icon.Icon-XS}"
+  },
+  "Radius": {
+    "$type": "number",
+    "$value": "{Radius.radius-S}"
+  },
+  "Horizontal Padding": {
+    "$type": "number",
+    "$value": "{spacer-8}"
+  },
+  "Vertical Padding": {
+    "$type": "number",
+    "$value": "{spacer-4}"
+  },
+  "Gap": {
+    "$type": "number",
+    "$value": "{spacer-4}"
+  },
+  "Line Height": {
+    "$type": "number",
+    "$value": "{spacer-18}"
+  },
+  "Add Item": {
+    "Height": {
+      "$type": "number",
+      "$value": 0
+    }
+  }
+}

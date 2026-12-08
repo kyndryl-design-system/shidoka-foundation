@@ -1,0 +1,66 @@
+{
+  "spacer-64": {
+    "$type": "number",
+    "$value": 64
+  },
+  "spacer-48": {
+    "$type": "number",
+    "$value": 48
+  },
+  "spacer-40": {
+    "$type": "number",
+    "$value": 40
+  },
+  "spacer-16": {
+    "$type": "number",
+    "$value": 16
+  },
+  "spacer-32": {
+    "$type": "number",
+    "$value": 32
+  },
+  "spacer-4": {
+    "$type": "number",
+    "$value": 4
+  },
+  "spacer-8": {
+    "$type": "number",
+    "$value": 8
+  },
+  "spacer-80": {
+    "$type": "number",
+    "$value": 80
+  },
+  "spacer-120": {
+    "$type": "number",
+    "$value": 120
+  },
+  "spacer-12": {
+    "$type": "number",
+    "$value": 12
+  },
+  "spacer-96": {
+    "$type": "number",
+    "$value": 96
+  },
+  "spacer-24": {
+    "$type": "number",
+    "$value": 24
+  },
+  "spacer-72": {
+    "$type": "number",
+    "$value": 72
+  },
+  "spacer-2": {
+    "$type": "number",
+    "$value": 2
+  },
+  "spacer-6": {
+    "$type": "number",
+    "$value": 6
+  },
+  "spacer-18": {
+    "$type": "number",
+    "$value": 18
+  }
+}

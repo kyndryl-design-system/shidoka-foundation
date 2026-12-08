@@ -1,0 +1,22 @@
+{
+  "border-width-05": {
+    "$type": "number",
+    "$value": 0.5
+  },
+  "border-width-2": {
+    "$type": "number",
+    "$value": 2
+  },
+  "border-width-1": {
+    "$type": "number",
+    "$value": 1
+  },
+  "border-width-8": {
+    "$type": "number",
+    "$value": 8
+  },
+  "border-width-3": {
+    "$type": "number",
+    "$value": 3
+  }
+}
