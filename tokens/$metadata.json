@@ -16,6 +16,17 @@
     "Themes/Wireframe",
     "Deprecated/Light",
     "Deprecated/Dark",
-    "Deprecated/Wireframe"
+    "Deprecated/Wireframe",
+    "Density/Comfort",
+    "Density/Compact",
+    "Density/Dense",
+    "Grid/Comfort",
+    "Grid/Compact",
+    "Spacing/Mode 1",
+    "Border/Mode 1",
+    "Component Size/L",
+    "Component Size/M",
+    "Component Size/S",
+    "Component Size/XS"
   ]
 }

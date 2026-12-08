@@ -1,0 +1,46 @@
+{
+  "Subtitle": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "density-XS": {
+    "$type": "number",
+    "$value": "{spacer-4}"
+  },
+  "density-M": {
+    "$type": "number",
+    "$value": "{spacer-8}"
+  },
+  "density-S": {
+    "$type": "number",
+    "$value": "{spacer-8}"
+  },
+  "density-L": {
+    "$type": "number",
+    "$value": "{spacer-8}"
+  },
+  "density-XXS": {
+    "$type": "number",
+    "$value": "{spacer-2}"
+  },
+  "Dashboard": {
+    "widget-gap": {
+      "$type": "number",
+      "$value": "{spacer-16}"
+    },
+    "section-gap": {
+      "$type": "number",
+      "$value": "{spacer-16}"
+    }
+  },
+  "Page": {
+    "section-gap-L": {
+      "$type": "number",
+      "$value": "{spacer-16}"
+    },
+    "section-gap-M": {
+      "$type": "number",
+      "$value": "{spacer-8}"
+    }
+  }
+}

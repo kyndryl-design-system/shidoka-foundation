@@ -1,0 +1,14 @@
+{
+  "Gutter": {
+    "$type": "number",
+    "$value": 16
+  },
+  "Offset": {
+    "$type": "number",
+    "$value": 88
+  },
+  "Width": {
+    "$type": "number",
+    "$value": 96
+  }
+}
