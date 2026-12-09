@@ -17,7 +17,7 @@
   },
   "density-L": {
     "$type": "number",
-    "$value": "{spacer-8}"
+    "$value": "{spacer-16}"
   },
   "density-XXS": {
     "$type": "number",

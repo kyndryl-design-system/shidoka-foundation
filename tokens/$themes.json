@@ -3428,8 +3428,7 @@
       "Horizontal Padding": "323387b882a79230afc4b57d5b2d58b98079998e",
       "Vertical Padding": "d81218a1c6fa472dfdb12117e43de09a0bad1f05",
       "Gap": "58bfd6b676471c7f7454776a9e545e7c2f2825a2",
-      "Line Height": "a164cf2348acbfec69c42c1b667afd70ff8fe54b",
-      "Add Item.Height": "dfc3eb0b6392464a94fd51b5f190ec74f473920f"
+      "Line Height": "a164cf2348acbfec69c42c1b667afd70ff8fe54b"
     },
     "$figmaModeId": "22763:3",
     "$figmaCollectionId": "VariableCollectionId:22763:1570"
@@ -3450,8 +3449,7 @@
       "Horizontal Padding": "323387b882a79230afc4b57d5b2d58b98079998e",
       "Vertical Padding": "d81218a1c6fa472dfdb12117e43de09a0bad1f05",
       "Gap": "58bfd6b676471c7f7454776a9e545e7c2f2825a2",
-      "Line Height": "a164cf2348acbfec69c42c1b667afd70ff8fe54b",
-      "Add Item.Height": "dfc3eb0b6392464a94fd51b5f190ec74f473920f"
+      "Line Height": "a164cf2348acbfec69c42c1b667afd70ff8fe54b"
     },
     "$figmaModeId": "22763:4",
     "$figmaCollectionId": "VariableCollectionId:22763:1570"
@@ -3472,8 +3470,7 @@
       "Horizontal Padding": "323387b882a79230afc4b57d5b2d58b98079998e",
       "Vertical Padding": "d81218a1c6fa472dfdb12117e43de09a0bad1f05",
       "Gap": "58bfd6b676471c7f7454776a9e545e7c2f2825a2",
-      "Line Height": "a164cf2348acbfec69c42c1b667afd70ff8fe54b",
-      "Add Item.Height": "dfc3eb0b6392464a94fd51b5f190ec74f473920f"
+      "Line Height": "a164cf2348acbfec69c42c1b667afd70ff8fe54b"
     },
     "$figmaModeId": "22763:5",
     "$figmaCollectionId": "VariableCollectionId:22763:1570"
@@ -3494,10 +3491,476 @@
       "Horizontal Padding": "323387b882a79230afc4b57d5b2d58b98079998e",
       "Vertical Padding": "d81218a1c6fa472dfdb12117e43de09a0bad1f05",
       "Gap": "58bfd6b676471c7f7454776a9e545e7c2f2825a2",
-      "Line Height": "a164cf2348acbfec69c42c1b667afd70ff8fe54b",
-      "Add Item.Height": "dfc3eb0b6392464a94fd51b5f190ec74f473920f"
+      "Line Height": "a164cf2348acbfec69c42c1b667afd70ff8fe54b"
     },
     "$figmaModeId": "22763:6",
     "$figmaCollectionId": "VariableCollectionId:22763:1570"
+  },
+  {
+    "id": "breakpoint sizes-values",
+    "name": "Values",
+    "group": "Breakpoint sizes",
+    "selectedTokenSets": {
+      "Breakpoint sizes/Values": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Center-Aligned - Max.Full Width": "ed9179fe654f6950446941af2b60bc1c83ed22f7",
+      "Left-Aligned - Max.Full Width": "f65e5fa4a31686eed7bf910590e252391870ae28",
+      "Center-Aligned - Max.Three-Fourth": "fad4e357f2e4a40004fea10460f9eeaac94c68c2",
+      "Left-Aligned - Max.Three-Fourth": "0cef42d2b0b65a25bf62b43ad393487b76f24f4e",
+      "Left-Aligned - Max.Two-Third": "108ce7acc71b093eca563be5a6d874889bad8ce0",
+      "Center-Aligned - Max.Two-Third": "4d06398854eb3c2f4f7486ebb5a066225ce013bc",
+      "Left-Aligned - Max.Half": "e4461698912b325f7ebf4da9ff263b770ec42eba",
+      "Center-Aligned - Max.Half": "300918a04d096f1c07e50e37f7fc8913335c9f9d",
+      "Center-Aligned - Max.One-Third": "e3396771abb451d7628b2cbbdd8f23ae21a04d4d",
+      "Left-Aligned - Max.One-Third": "baca5f4e438cc1ef0ba69f4c1c1cf8afcaaf8bd0",
+      "Center-Aligned - Max.One-Fourth": "a3bc7f724671019191bfa37edeeb1766f5f2d150",
+      "Left-Aligned - Max.One-Fourth": "4eb584a80d0f2541fc5ff7e753cee8797ceabb92",
+      "Center-Aligned - Max.Canvas": "0c7c0fd8a1e9e63b3d3cc86b785dd01defbeef8a",
+      "Left-Aligned - Max.Canvas": "b454649cc7f036702456bc70ad1db52031671b7a",
+      "Center-Aligned - Xlg.Canvas": "4b6742c5d789dce59b8665ab75e942883a7a0328",
+      "Center-Aligned - Xlg.Full Width": "711ae6c55ef3513601b00cbe0e2a422525a37d53",
+      "Center-Aligned - Xlg.Three-Fourth": "75727b82850586f388f04289d8efb5203276d644",
+      "Center-Aligned - Xlg.Two-Third": "b9f2cf79946a810cd9b468c982afc89185879e55",
+      "Center-Aligned - Xlg.Half": "b92813f49c98cf4912dcf03653730cede2a47d4d",
+      "Center-Aligned - Xlg.One-Third": "53245f7ae37a9c4404a5c805b22559a41bd1f10d",
+      "Center-Aligned - Xlg.One-Fourth": "4180f1163a7bf8bcf330534cab00e6742042ff39",
+      "Center-Aligned - Lg.Canvas": "252d12e72df1dd82010c20746cc6b525a9d13e16",
+      "Center-Aligned - Lg.Full Width": "f5b3f769d36f500ec4ee77cce26a82eaa1f42bb2",
+      "Center-Aligned - Lg.Three-Fourth": "be10f7af24e4eeaa6e8530f6a59e93d872b7f674",
+      "Center-Aligned - Lg.Two-Third": "645789e6b86b099fc48b3e32410dddf1325e4cd3",
+      "Center-Aligned - Lg.Half": "785d2c1fb1565d2d51fb824a2ab0abd46a60e1fa",
+      "Center-Aligned - Lg.One-Third": "aa604d4be38f7b1f2890f3a578cf3df3152d4d32",
+      "Center-Aligned - Lg.One-Fourth": "37a85c4dc02d16d00e766e05ba6f773437db3f5f",
+      "Center-Aligned - Md.Canvas": "9609f17e90a74cae5107a3e26929e06eade86b3a",
+      "Center-Aligned - Md.Full Width": "3b51301bdeceb2897ee1611c8879b7bc1c1cdb2f",
+      "Center-Aligned - Md.Three-Fourth": "f283e4a0810f461161adc7e399cba63e084e95f8",
+      "Center-Aligned - Md.Two-Third": "f16c649d108fde7763d8d744b9448ccd27246fad",
+      "Center-Aligned - Md.Half": "6c55067dc0da794d24c5c130fe906d5c8e3314c2",
+      "Center-Aligned - Md.One-Third": "e516dbbf207eacb8cf7647b8062d3d17a9f6f029",
+      "Center-Aligned - Md.One-Fourth": "18c57d4fbffdec955718f0acc73b091c505712ac",
+      "Center-Aligned - Sm.Canvas": "2fcc543a9605c4b55d91423b64512f5b9806d943",
+      "Center-Aligned - Sm.Full Width": "bc768a2aed56e41a087d0963d757df7e231ca85b",
+      "Center-Aligned - Sm.Three-Fourth": "e2e30fec14e2401739d4feb0ca6c5c472e585ccd",
+      "Center-Aligned - Sm.Two-Third": "7bbdd42924efa6c87a4a467d8ff4e77592230217",
+      "Center-Aligned - Sm.Half": "f40b55cf575d49841baa8273d5b73b7f70a174e9",
+      "Center-Aligned - Sm.One-Third": "cff01ce52afd3e14f423acc3df94cb13a1b53621",
+      "Center-Aligned - Sm.One-Fourth": "0db630e86566933be3b641df3dc18796fb35493a",
+      "Left-Aligned - Xlg.Canvas": "6da6f7f0e203e484b2a73a678c1775e7b94bd5ea",
+      "Left-Aligned - Xlg.Full Width": "dc30ba7d6035025902185a873bf46d4fe40680ae",
+      "Left-Aligned - Xlg.Three-Fourth": "f10e8849882a5731d94c05a19756cdf2c415396a",
+      "Left-Aligned - Xlg.Two-Third": "54ec35f3b91df80581a5d8b398bfac8562cf8dfc",
+      "Left-Aligned - Xlg.Half": "2f4dee3243b24cc583ec41e8d86abfa9eea2954f",
+      "Left-Aligned - Xlg.One-Third": "d5963f5e796125494ca95012b19cf2ccdd9efc5b",
+      "Left-Aligned - Xlg.One-Fourth": "cc65f897d78c3305ac6b167b7bd33b0d6d7645ab",
+      "Left-Aligned - Lg.Canvas": "1e5fb5c9d130b24ed1c4f9a685e22fdeb4349221",
+      "Left-Aligned - Lg.Full Width": "c31d86bd52736198d46d8d1dffe6204cfe30d2e9",
+      "Left-Aligned - Lg.Three-Fourth": "52e65c8cce22390131252c872f29bcdbec6013c0",
+      "Left-Aligned - Lg.Two-Third": "790b5320c9c0e35f5e9fc5e2eec8275d5d2dfd77",
+      "Left-Aligned - Lg.Half": "731682886861545b7288d0ec0268b3fd18b417d5",
+      "Left-Aligned - Lg.One-Third": "6956e3661ae37d40671dd0a108d13a84862a35b0",
+      "Left-Aligned - Lg.One-Fourth": "5072a6de87733cddabd70b2abf8de0ec44ea24c0",
+      "Left-Aligned - Md.Canvas": "f0baf8c35f94c3ae821a28fed762c220aa2dd716",
+      "Left-Aligned - Md.Full Width": "d9a7b29ad009147af3487e17b391f44e4e964b5a",
+      "Left-Aligned - Md.Three-Fourth": "386f360574d6a63131ba98ab264760880cb1621d",
+      "Left-Aligned - Md.Two-Third": "221ab0a5a75063e8cb4b86ba6899413fc201c41b",
+      "Left-Aligned - Md.Half": "98f6ac6589a195e3e39208b16e0ce26d36839cd4",
+      "Left-Aligned - Md.One-Third": "e1d4c6faab039c1a6a7b4b3ad88b16736c971358",
+      "Left-Aligned - Md.One-Fourth": "71565132c4f6813e697fcd466ce8e6bb9fb357bb",
+      "Left-Aligned - Sm.Canvas": "59861631582d6574e5e566e68106aa3d0dafddb6",
+      "Left-Aligned - Sm.Full Width": "3aba972bab9ae7230c01300fdf81b91143878be8",
+      "Left-Aligned - Sm.Three-Fourth": "905bb37098e1d35f100a333aa2f1e29864c86e7e",
+      "Left-Aligned - Sm.Two-Third": "15f78ec2b7174e17737833a7b02ecc60ea07a578",
+      "Left-Aligned - Sm.Half": "93c7a997cd254bb2f94e972667d466e55e116161",
+      "Left-Aligned - Sm.One-Third": "2daa6b57bde425402bb280405bcaf6fbd7a7f76e",
+      "Left-Aligned - Sm.One-Fourth": "516ca9c317fc718c125ce1e7902c4a8527d63dcb"
+    },
+    "$figmaModeId": "420:0",
+    "$figmaCollectionId": "VariableCollectionId:420:8"
+  },
+  {
+    "id": "size mapping-c - xlg",
+    "name": "C - Xlg",
+    "group": "Size Mapping",
+    "selectedTokenSets": {
+      "Size Mapping/C - Xlg": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Full": "d457100a6c2e4877150f50650528e3d1e20646ea",
+      "Two-Third": "a7e7b1750a1be836fad07a00018d3eb9b5ff9204",
+      "One-Third": "a64e06c0bd3eca04436b4430c3fba126ff176763",
+      "Three-Fourth": "828adc9d8165c07e822af68dbb06921f9df41d09",
+      "Half": "ecb70c215229fac93ff8dd8ee16ee268ad5b618e",
+      "One-Fourth": "3b747d9f9471dd1c6fddcd92d49256586aa990ce",
+      "Canvas Size": "d2c627a9fff37d57d94bcace265f201ebb1e7fe5"
+    },
+    "$figmaModeId": "422:3",
+    "$figmaCollectionId": "VariableCollectionId:422:1026"
+  },
+  {
+    "id": "size mapping-c - max",
+    "name": "C - Max",
+    "group": "Size Mapping",
+    "selectedTokenSets": {
+      "Size Mapping/C - Max": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Full": "d457100a6c2e4877150f50650528e3d1e20646ea",
+      "Two-Third": "a7e7b1750a1be836fad07a00018d3eb9b5ff9204",
+      "One-Third": "a64e06c0bd3eca04436b4430c3fba126ff176763",
+      "Three-Fourth": "828adc9d8165c07e822af68dbb06921f9df41d09",
+      "Half": "ecb70c215229fac93ff8dd8ee16ee268ad5b618e",
+      "One-Fourth": "3b747d9f9471dd1c6fddcd92d49256586aa990ce",
+      "Canvas Size": "d2c627a9fff37d57d94bcace265f201ebb1e7fe5"
+    },
+    "$figmaModeId": "422:4",
+    "$figmaCollectionId": "VariableCollectionId:422:1026"
+  },
+  {
+    "id": "size mapping-c - lg",
+    "name": "C - Lg",
+    "group": "Size Mapping",
+    "selectedTokenSets": {
+      "Size Mapping/C - Lg": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Full": "d457100a6c2e4877150f50650528e3d1e20646ea",
+      "Two-Third": "a7e7b1750a1be836fad07a00018d3eb9b5ff9204",
+      "One-Third": "a64e06c0bd3eca04436b4430c3fba126ff176763",
+      "Three-Fourth": "828adc9d8165c07e822af68dbb06921f9df41d09",
+      "Half": "ecb70c215229fac93ff8dd8ee16ee268ad5b618e",
+      "One-Fourth": "3b747d9f9471dd1c6fddcd92d49256586aa990ce",
+      "Canvas Size": "d2c627a9fff37d57d94bcace265f201ebb1e7fe5"
+    },
+    "$figmaModeId": "422:5",
+    "$figmaCollectionId": "VariableCollectionId:422:1026"
+  },
+  {
+    "id": "size mapping-c- md",
+    "name": "C- Md",
+    "group": "Size Mapping",
+    "selectedTokenSets": {
+      "Size Mapping/C- Md": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Full": "d457100a6c2e4877150f50650528e3d1e20646ea",
+      "Two-Third": "a7e7b1750a1be836fad07a00018d3eb9b5ff9204",
+      "One-Third": "a64e06c0bd3eca04436b4430c3fba126ff176763",
+      "Three-Fourth": "828adc9d8165c07e822af68dbb06921f9df41d09",
+      "Half": "ecb70c215229fac93ff8dd8ee16ee268ad5b618e",
+      "One-Fourth": "3b747d9f9471dd1c6fddcd92d49256586aa990ce",
+      "Canvas Size": "d2c627a9fff37d57d94bcace265f201ebb1e7fe5"
+    },
+    "$figmaModeId": "422:6",
+    "$figmaCollectionId": "VariableCollectionId:422:1026"
+  },
+  {
+    "id": "size mapping-c- sm",
+    "name": "C- Sm",
+    "group": "Size Mapping",
+    "selectedTokenSets": {
+      "Size Mapping/C- Sm": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Full": "d457100a6c2e4877150f50650528e3d1e20646ea",
+      "Two-Third": "a7e7b1750a1be836fad07a00018d3eb9b5ff9204",
+      "One-Third": "a64e06c0bd3eca04436b4430c3fba126ff176763",
+      "Three-Fourth": "828adc9d8165c07e822af68dbb06921f9df41d09",
+      "Half": "ecb70c215229fac93ff8dd8ee16ee268ad5b618e",
+      "One-Fourth": "3b747d9f9471dd1c6fddcd92d49256586aa990ce",
+      "Canvas Size": "d2c627a9fff37d57d94bcace265f201ebb1e7fe5"
+    },
+    "$figmaModeId": "422:7",
+    "$figmaCollectionId": "VariableCollectionId:422:1026"
+  },
+  {
+    "id": "size mapping-l - max",
+    "name": "L - Max",
+    "group": "Size Mapping",
+    "selectedTokenSets": {
+      "Size Mapping/L - Max": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Full": "d457100a6c2e4877150f50650528e3d1e20646ea",
+      "Two-Third": "a7e7b1750a1be836fad07a00018d3eb9b5ff9204",
+      "One-Third": "a64e06c0bd3eca04436b4430c3fba126ff176763",
+      "Three-Fourth": "828adc9d8165c07e822af68dbb06921f9df41d09",
+      "Half": "ecb70c215229fac93ff8dd8ee16ee268ad5b618e",
+      "One-Fourth": "3b747d9f9471dd1c6fddcd92d49256586aa990ce",
+      "Canvas Size": "d2c627a9fff37d57d94bcace265f201ebb1e7fe5"
+    },
+    "$figmaModeId": "465:1",
+    "$figmaCollectionId": "VariableCollectionId:422:1026"
+  },
+  {
+    "id": "size mapping-l - xlg",
+    "name": "L - Xlg",
+    "group": "Size Mapping",
+    "selectedTokenSets": {
+      "Size Mapping/L - Xlg": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Full": "d457100a6c2e4877150f50650528e3d1e20646ea",
+      "Two-Third": "a7e7b1750a1be836fad07a00018d3eb9b5ff9204",
+      "One-Third": "a64e06c0bd3eca04436b4430c3fba126ff176763",
+      "Three-Fourth": "828adc9d8165c07e822af68dbb06921f9df41d09",
+      "Half": "ecb70c215229fac93ff8dd8ee16ee268ad5b618e",
+      "One-Fourth": "3b747d9f9471dd1c6fddcd92d49256586aa990ce",
+      "Canvas Size": "d2c627a9fff37d57d94bcace265f201ebb1e7fe5"
+    },
+    "$figmaModeId": "465:2",
+    "$figmaCollectionId": "VariableCollectionId:422:1026"
+  },
+  {
+    "id": "size mapping-l - lg",
+    "name": "L - Lg",
+    "group": "Size Mapping",
+    "selectedTokenSets": {
+      "Size Mapping/L - Lg": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Full": "d457100a6c2e4877150f50650528e3d1e20646ea",
+      "Two-Third": "a7e7b1750a1be836fad07a00018d3eb9b5ff9204",
+      "One-Third": "a64e06c0bd3eca04436b4430c3fba126ff176763",
+      "Three-Fourth": "828adc9d8165c07e822af68dbb06921f9df41d09",
+      "Half": "ecb70c215229fac93ff8dd8ee16ee268ad5b618e",
+      "One-Fourth": "3b747d9f9471dd1c6fddcd92d49256586aa990ce",
+      "Canvas Size": "d2c627a9fff37d57d94bcace265f201ebb1e7fe5"
+    },
+    "$figmaModeId": "466:3",
+    "$figmaCollectionId": "VariableCollectionId:422:1026"
+  },
+  {
+    "id": "size mapping-l - md",
+    "name": "L - Md",
+    "group": "Size Mapping",
+    "selectedTokenSets": {
+      "Size Mapping/L - Md": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Full": "d457100a6c2e4877150f50650528e3d1e20646ea",
+      "Two-Third": "a7e7b1750a1be836fad07a00018d3eb9b5ff9204",
+      "One-Third": "a64e06c0bd3eca04436b4430c3fba126ff176763",
+      "Three-Fourth": "828adc9d8165c07e822af68dbb06921f9df41d09",
+      "Half": "ecb70c215229fac93ff8dd8ee16ee268ad5b618e",
+      "One-Fourth": "3b747d9f9471dd1c6fddcd92d49256586aa990ce",
+      "Canvas Size": "d2c627a9fff37d57d94bcace265f201ebb1e7fe5"
+    },
+    "$figmaModeId": "466:4",
+    "$figmaCollectionId": "VariableCollectionId:422:1026"
+  },
+  {
+    "id": "size mapping-l - sm",
+    "name": "L - Sm",
+    "group": "Size Mapping",
+    "selectedTokenSets": {
+      "Size Mapping/L - Sm": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Full": "d457100a6c2e4877150f50650528e3d1e20646ea",
+      "Two-Third": "a7e7b1750a1be836fad07a00018d3eb9b5ff9204",
+      "One-Third": "a64e06c0bd3eca04436b4430c3fba126ff176763",
+      "Three-Fourth": "828adc9d8165c07e822af68dbb06921f9df41d09",
+      "Half": "ecb70c215229fac93ff8dd8ee16ee268ad5b618e",
+      "One-Fourth": "3b747d9f9471dd1c6fddcd92d49256586aa990ce",
+      "Canvas Size": "d2c627a9fff37d57d94bcace265f201ebb1e7fe5"
+    },
+    "$figmaModeId": "466:6",
+    "$figmaCollectionId": "VariableCollectionId:422:1026"
+  },
+  {
+    "id": "misc - deprecated-mode 1",
+    "name": "Mode 1",
+    "group": "Misc - Deprecated",
+    "selectedTokenSets": {
+      "Misc - Deprecated/Mode 1": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Border.Border M": "4911e7540ba8497d3120be86945276a10d812cb7",
+      "Border.Border L": "4fbf127bca481d74d9bbe864e80dd552eea944eb",
+      "Spacer.Spacer Eight": "8aacf7473d3b198cc07512793b0dd7ad38dbcf12",
+      "Spacer.Spacer Quarter": "ccf2ce744a350cf47ea5eff624a3fe446f7d3901",
+      "Spacer.Spacer Half": "53041678d87d92c04b08080e0c7c6e57cd5e4426",
+      "Spacer.Spacer Three-Quarter": "23d7a5ebd17c32937cbe371d4821c964f0ece791",
+      "Spacer.Spacer One": "80a6e21454b74bcb91c2c86df21a41f4919a172a",
+      "Spacer.Spacer One-and-Half": "2437920ff2eeb52b4b72f71c0cbabc0d72a2c539",
+      "Spacer.Spacer Two": "9db4f5e45ed44b60e31afede3ec274d2f99a2c73",
+      "Spacer.Spacer Two-and-Half": "d491e5e0e8a52a3d059a7df696f008926b42f7c4",
+      "Spacer.Spacer Three": "7e9e9d146386ad5be45e2a1a92c1b2bed84c96bf",
+      "Spacer.Spacer Four": "4a6c72cf9fc77c531e190dc1e15201530bfa9540",
+      "Spacer.Spacer Four-and-Half": "6b361a295d62a74c9a1a638ce05d96989934503e",
+      "Spacer.Spacer Five": "147fad057a5562a4977ecff5f23b59a78ad30918",
+      "Spacer.Spacer Six": "7e99eecaa889b7fcdafcd49a7ae4c9341bc92e8f",
+      "Spacer.Spacer Seven-and-Half": "6a1c7cd9e5dfb332146fd91b3b77d97b47101d5a",
+      "Corner.Corner S": "76b8cc23da809816de9567a748a0a458dc983eab",
+      "Corner.Corner M": "03e7c4ebaadc1e86ed010f3c2cd6205349aa6d71",
+      "Corner.Corner L": "265e6b3cb97a4f5e26155141bb64ee0f13d6a0b6",
+      "Blur.Medium": "a75c1d1f34100c98c1691c58d90b9bc4dcbe511a"
+    },
+    "$figmaModeId": "5821:0",
+    "$figmaCollectionId": "VariableCollectionId:5821:5758"
+  },
+  {
+    "id": "component - deprecated-light",
+    "name": "Light",
+    "group": "Component - Deprecated",
+    "selectedTokenSets": {
+      "Component - Deprecated/Light": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Card.Card Border-color Clickable": "a1ee345999166af2c2a6c338de02c6e09570f491",
+      "Card.Card Padding": "72f4c66f2a286c21e52800a530b40851c8598c60",
+      "Card.Card Border-width": "9397e3bea0e7657e7564cb634ac1a100514f4663",
+      "Card.Card Corner": "2f6fa388b927aefbfd25172bd90f5bda9dcdef7d",
+      "Show Date": "982bd22a970dd3912c7efbabe1d12d33f5b832dd",
+      "Tag.Radius": "253f94903f4aa257fadc3cec63275333c7b248fa",
+      "Tag.Horizontal Padding": "ed627e048fd251a1091c296ea437f712b4b7a6e5",
+      "Tag.Icon Padding": "784d2faf7240c4671ffefa963005e62d0b8522f4",
+      "Tag.Vertical padding": "28a278555ff31f41c2a0359cf8ad1555954fadf6",
+      "Tag.Content Padding": "829493fbac1f08e15c47a833f97e733715cdabbd",
+      "Tag.Border": "65513b87d82a93988eaa2de0473116080c3a5a4c",
+      "Badge.Radius": "0dfc6d5617e256311182a5b2f390a9006a40c8b2",
+      "Badge.Border": "58eb0d0869e45fd16d81e6af932f25fee4b8e0a1",
+      "Badge.Horizontal Padding": "1f45ba16f9801891bd36c4b0deb7b8be8633dfd0",
+      "Badge.Vertical padding": "68f28af768602eeb374a5e624bf3b303c7ec9445",
+      "Badge.Content Padding": "e64adce00fd9f940f6a194a5d8d9dc020965346b"
+    },
+    "$figmaModeId": "5842:0",
+    "$figmaCollectionId": "VariableCollectionId:5842:5"
+  },
+  {
+    "id": "component - deprecated-dark",
+    "name": "Dark",
+    "group": "Component - Deprecated",
+    "selectedTokenSets": {
+      "Component - Deprecated/Dark": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Card.Card Border-color Clickable": "a1ee345999166af2c2a6c338de02c6e09570f491",
+      "Card.Card Padding": "72f4c66f2a286c21e52800a530b40851c8598c60",
+      "Card.Card Border-width": "9397e3bea0e7657e7564cb634ac1a100514f4663",
+      "Card.Card Corner": "2f6fa388b927aefbfd25172bd90f5bda9dcdef7d",
+      "Show Date": "982bd22a970dd3912c7efbabe1d12d33f5b832dd",
+      "Tag.Radius": "253f94903f4aa257fadc3cec63275333c7b248fa",
+      "Tag.Horizontal Padding": "ed627e048fd251a1091c296ea437f712b4b7a6e5",
+      "Tag.Icon Padding": "784d2faf7240c4671ffefa963005e62d0b8522f4",
+      "Tag.Vertical padding": "28a278555ff31f41c2a0359cf8ad1555954fadf6",
+      "Tag.Content Padding": "829493fbac1f08e15c47a833f97e733715cdabbd",
+      "Tag.Border": "65513b87d82a93988eaa2de0473116080c3a5a4c",
+      "Badge.Radius": "0dfc6d5617e256311182a5b2f390a9006a40c8b2",
+      "Badge.Border": "58eb0d0869e45fd16d81e6af932f25fee4b8e0a1",
+      "Badge.Horizontal Padding": "1f45ba16f9801891bd36c4b0deb7b8be8633dfd0",
+      "Badge.Vertical padding": "68f28af768602eeb374a5e624bf3b303c7ec9445",
+      "Badge.Content Padding": "e64adce00fd9f940f6a194a5d8d9dc020965346b"
+    },
+    "$figmaModeId": "22558:0",
+    "$figmaCollectionId": "VariableCollectionId:5842:5"
+  },
+  {
+    "id": "component - deprecated-wireframe",
+    "name": "Wireframe",
+    "group": "Component - Deprecated",
+    "selectedTokenSets": {
+      "Component - Deprecated/Wireframe": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Card.Card Border-color Clickable": "a1ee345999166af2c2a6c338de02c6e09570f491",
+      "Card.Card Padding": "72f4c66f2a286c21e52800a530b40851c8598c60",
+      "Card.Card Border-width": "9397e3bea0e7657e7564cb634ac1a100514f4663",
+      "Card.Card Corner": "2f6fa388b927aefbfd25172bd90f5bda9dcdef7d",
+      "Show Date": "982bd22a970dd3912c7efbabe1d12d33f5b832dd",
+      "Tag.Radius": "253f94903f4aa257fadc3cec63275333c7b248fa",
+      "Tag.Horizontal Padding": "ed627e048fd251a1091c296ea437f712b4b7a6e5",
+      "Tag.Icon Padding": "784d2faf7240c4671ffefa963005e62d0b8522f4",
+      "Tag.Vertical padding": "28a278555ff31f41c2a0359cf8ad1555954fadf6",
+      "Tag.Content Padding": "829493fbac1f08e15c47a833f97e733715cdabbd",
+      "Tag.Border": "65513b87d82a93988eaa2de0473116080c3a5a4c",
+      "Badge.Radius": "0dfc6d5617e256311182a5b2f390a9006a40c8b2",
+      "Badge.Border": "58eb0d0869e45fd16d81e6af932f25fee4b8e0a1",
+      "Badge.Horizontal Padding": "1f45ba16f9801891bd36c4b0deb7b8be8633dfd0",
+      "Badge.Vertical padding": "68f28af768602eeb374a5e624bf3b303c7ec9445",
+      "Badge.Content Padding": "e64adce00fd9f940f6a194a5d8d9dc020965346b"
+    },
+    "$figmaModeId": "22558:1",
+    "$figmaCollectionId": "VariableCollectionId:5842:5"
+  },
+  {
+    "id": "density - deprecated-comfort",
+    "name": "Comfort",
+    "group": "Density - Deprecated",
+    "selectedTokenSets": {
+      "Density - Deprecated/Comfort": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Padding": "4ee328f51f2430d0a1d528a73588a4c8899bae34",
+      "Margin": "17726e49e9371731103ce0b7dcbf34887f2a81c9"
+    },
+    "$figmaModeId": "22488:0",
+    "$figmaCollectionId": "VariableCollectionId:22488:3191"
+  },
+  {
+    "id": "density - deprecated-compact",
+    "name": "Compact",
+    "group": "Density - Deprecated",
+    "selectedTokenSets": {
+      "Density - Deprecated/Compact": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Padding": "4ee328f51f2430d0a1d528a73588a4c8899bae34",
+      "Margin": "17726e49e9371731103ce0b7dcbf34887f2a81c9"
+    },
+    "$figmaModeId": "22488:1",
+    "$figmaCollectionId": "VariableCollectionId:22488:3191"
+  },
+  {
+    "id": "size-value",
+    "name": "Value",
+    "group": "Size",
+    "selectedTokenSets": {
+      "Size/Value": "enabled"
+    },
+    "$figmaStyleReferences": {},
+    "$figmaVariableReferences": {
+      "Height.height-XXS": "0f131e63a946f7788ef0bb0376f604c750a499b7",
+      "Height.height-XS": "5b80509fec11396b75569aaceededd0ea1084efd",
+      "Height.height-S": "49f6a9767e68943ecbd3527b23090b9793d9beb1",
+      "Height.height-M": "a63d35e8cacc9967c626404630b395b9c54bf72c",
+      "Height.height-L": "23b7421ee6536150a21c094c8a93dbc0b6f2e8c8",
+      "Font.font-L": "2915bd28863e91009b50db7fa65bbb3664c379de",
+      "Font.font-M": "14a94f1e1823bf62098f707f5a74a2785cd41d94",
+      "Font.font-S": "f492d2c70e902dea7f35b466fe78c27499599ad9",
+      "Font.font-XS": "25a7529e32fe3d82b385c90b3cff9761b80afb6e",
+      "Font.font-XXS": "a8f55d9c49a8b54661dbf7bf08ad416e9a903bca",
+      "Icon.icon-L": "e271f1b69fdccc5009e772275a8e7e314d3ecb9d",
+      "Icon.icon-M": "cd0b1af9513d418132fe4989e058318b7d86ef5d",
+      "Icon.icon-S": "ab1a7b2a18533c097290f36a94cf8a2fa0cd993a",
+      "Icon.Icon-XS": "1b7bbc98ff71994f040f2eabeef80c8d6b5f6c50",
+      "Icon.icon-XXS": "c2dc560c2367b1ceeafe10e2540448bd5130188b",
+      "Radius.radius-L": "b2b3e264ca84b21e98d732bfee70473276979daa",
+      "Radius.radius-M": "03c074dce47caec6dfe3571446d902695d67f582",
+      "Radius.radius-S": "d93d8c2209a2fa97903514b0ddad98c01298b7d5",
+      "Radius.radius-XS": "34d26d0c53196f3a0be471d44c2f0cf34968e147",
+      "Radius.radius-XXS": "c9b0794f0960fc09cc299913c905f2608715efd5",
+      "Height.height-XL": "932e4dccf464530b7a855cdbcca1c9847db80fec"
+    },
+    "$figmaModeId": "22574:3",
+    "$figmaCollectionId": "VariableCollectionId:22572:1166"
   }
 ]
