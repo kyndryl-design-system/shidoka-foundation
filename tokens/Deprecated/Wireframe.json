@@ -574,21 +574,5 @@
         }
       }
     }
-  },
-  "🆕 Border": {
-    "Level": {
-      "Default": {
-        "$type": "color",
-        "$value": "{Border.Level.Default}"
-      }
-    }
-  },
-  "-Text": {
-    "Status": {
-      "Informational": {
-        "$type": "color",
-        "$value": "{Text.Status.Informational}"
-      }
-    }
   }
 }

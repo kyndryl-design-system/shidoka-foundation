@@ -348,8 +348,6 @@ describe('root.css compatibility with published 2.8.22', () => {
     '--kd-color-border-level-default: light-dark(var(--kd-color-dark-stone-50), var(--kd-color-cool-gray-40))',
     '--kd-color-status-error-critical-light: light-dark(var(--kd-color-rag-critical-20), var(--kd-color-rag-critical-20))',
     '--kd-color-status-error-critical-dark: light-dark(var(--kd-color-rag-critical-100), var(--kd-color-rag-critical-100))',
-    '--kd-color-🆕-border-level-default: light-dark(var(--kd-color-border-level-default), var(--kd-color-border-level-default))',
-    '--kd-color--text-status-informational: light-dark(var(--kd-color-text-status-informational), var(--kd-color-text-status-informational))',
   ];
 
   function removeExpectedColors(
