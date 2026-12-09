@@ -100,3 +100,7 @@ jobs:
         env:
           HOME: /root
         run: npm run test
+
+      - name: Run unit tests
+        if: ${{ !cancelled() }}
+        run: npm run test:unit
