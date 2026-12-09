@@ -252,6 +252,7 @@
   --kd-color-text-status-amber: light-dark(var(--kd-color-misc-yellow-60), var(--kd-color-misc-yellow-dark));
   --kd-color-text-status-green: light-dark(var(--kd-color-misc-green-60), var(--kd-color-misc-green-30));
   --kd-color-text-status-blue: light-dark(var(--kd-color-misc-blue-115), var(--kd-color-misc-blue-110));
+  --kd-color-text-status-informational: light-dark(var(--kd-color-misc-blue-dark), var(--kd-color-misc-blue-dark));
   --kd-color-text-status-buttons-error-enabled: light-dark(var(--kd-color-rag-error-100), var(--kd-color-rag-error-10));
   --kd-color-text-status-buttons-error-hover: light-dark(var(--kd-color-rag-error-110), var(--kd-color-rag-error-10));
   --kd-color-text-status-buttons-error-focused: light-dark(var(--kd-color-rag-error-100), var(--kd-color-rag-error-10));
@@ -414,6 +415,7 @@
   --kd-color-border-level-primary: light-dark(var(--kd-color-opacity-dark-30), var(--kd-color-opacity-light-30));
   --kd-color-border-level-secondary: light-dark(var(--kd-color-opacity-dark-20), var(--kd-color-opacity-light-20));
   --kd-color-border-level-tertiary: light-dark(var(--kd-color-opacity-dark-10), var(--kd-color-opacity-light-10));
+  --kd-color-border-level-default: light-dark(var(--kd-color-dark-stone-50), var(--kd-color-cool-gray-40));
   --kd-color-border-ui-pressed: light-dark(var(--kd-color-interactive-80-primary), var(--kd-color-interactive-10));
   --kd-color-border-ui-default: light-dark(var(--kd-color-opacity-dark-20), var(--kd-color-opacity-light-30));
   --kd-color-border-ui-hover: light-dark(var(--kd-color-interactive-60), var(--kd-color-interactive-20));
@@ -860,8 +862,6 @@
   --kd-color-temporary-background-unread: light-dark(var(--kd-color-spruce-15), var(--kd-color-spruce-90));
   --kd-color-temporary-border-read: light-dark(var(--kd-color-interactive-3), var(--kd-color-interactive-107));
   --kd-color-temporary-border-unread: light-dark(var(--kd-color-spruce-30), var(--kd-color-spruce-60));
-  --kd-color-🆕-border-level-default: light-dark(var(--kd-color-dark-stone-50), var(--kd-color-cool-gray-40));
-  --kd-color--text-status-informational: light-dark(var(--kd-color-misc-blue-dark), var(--kd-color-misc-blue-dark));
   --kd-color-tags-background-blue: light-dark(var(--kd-color-rag-information-20), var(--kd-color-rag-information-20));
   --kd-color-tags-background-warning: light-dark(var(--kd-color-rag-warning-20), var(--kd-color-rag-warning-20));
   --kd-color-tags-background-success: light-dark(var(--kd-color-rag-success-20), var(--kd-color-rag-success-20));

@@ -1165,6 +1165,15 @@
       "Blue": {
         "$type": "color",
         "$value": "{Misc.Blue.110}"
+      },
+      "Informational": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ]
+        },
+        "$type": "color",
+        "$value": "{Misc.Blue.Dark}"
       }
     },
     "Status Buttons": {
@@ -1879,6 +1888,15 @@
       "Tertiary": {
         "$type": "color",
         "$value": "{Opacity.Light.10}"
+      },
+      "Default": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "STROKE_COLOR"
+          ]
+        },
+        "$type": "color",
+        "$value": "{Cool Gray.40}"
       }
     },
     "UI": {
@@ -3867,32 +3885,6 @@
       "Unread": {
         "$type": "color",
         "$value": "{Spruce.60}"
-      }
-    }
-  },
-  "🆕 Border": {
-    "Level": {
-      "Default": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "STROKE_COLOR"
-          ]
-        },
-        "$type": "color",
-        "$value": "{Cool Gray.40}"
-      }
-    }
-  },
-  "-Text": {
-    "Status": {
-      "Informational": {
-        "$extensions": {
-          "com.figma.scopes": [
-            "TEXT_FILL"
-          ]
-        },
-        "$type": "color",
-        "$value": "{Misc.Blue.Dark}"
       }
     }
   }
