@@ -23,7 +23,7 @@
     },
     "Lavender-opacity": {
       "$type": "color",
-      "$value": "#0e0e17e5",
+      "$value": "#0e0e17e6",
       "$extensions": {
         "com.figma.scopes": []
       }
@@ -1077,7 +1077,7 @@
       },
       "70": {
         "$type": "color",
-        "$value": "#ff6b57b2"
+        "$value": "#ff6b57b3"
       },
       "80": {
         "$type": "color",
@@ -1085,7 +1085,7 @@
       },
       "90": {
         "$type": "color",
-        "$value": "#ff6b57e5"
+        "$value": "#ff6b57e6"
       },
       "100": {
         "$type": "color",
@@ -1143,7 +1143,7 @@
       },
       "70": {
         "$type": "color",
-        "$value": "#8ecfd9b2"
+        "$value": "#8ecfd9b3"
       },
       "80": {
         "$type": "color",
@@ -1151,7 +1151,7 @@
       },
       "90": {
         "$type": "color",
-        "$value": "#8ecfd9e5"
+        "$value": "#8ecfd9e6"
       },
       "100": {
         "$type": "color",
