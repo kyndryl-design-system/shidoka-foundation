@@ -2509,6 +2509,28 @@
       "Foreground": {
         "$type": "color",
         "$value": "{RAG.Error.100}"
+      },
+      "Critical Light": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE_COLOR",
+            "EFFECT_COLOR"
+          ]
+        },
+        "$type": "color",
+        "$value": "{RAG.Critical.20}"
+      },
+      "Critical Dark": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE_COLOR",
+            "EFFECT_COLOR"
+          ]
+        },
+        "$type": "color",
+        "$value": "{RAG.Critical.100}"
       }
     },
     "Success": {
@@ -3845,6 +3867,32 @@
       "Unread": {
         "$type": "color",
         "$value": "{Spruce.30}"
+      }
+    }
+  },
+  "🆕 Border": {
+    "Level": {
+      "Default": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "STROKE_COLOR"
+          ]
+        },
+        "$type": "color",
+        "$value": "{Dark Stone.50}"
+      }
+    }
+  },
+  "-Text": {
+    "Status": {
+      "Informational": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ]
+        },
+        "$type": "color",
+        "$value": "{Misc.Blue.Dark}"
       }
     }
   }

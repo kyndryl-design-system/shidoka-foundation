@@ -352,7 +352,24 @@
       "Sea.105": "f22f9b188c3bd68611c5f6dea5fcbd1092ee0cce",
       "Sea.110": "87e554d0d48ee98a4d3d69d6c502a71c94e3e930",
       "RAG.Critical.120": "f16485145f12d60362dd493bba9274f36dce8f88",
-      "Misc.Blue.75": "75bbaa75511c02810d3282ec41217b31d914d816"
+      "Misc.Blue.75": "75bbaa75511c02810d3282ec41217b31d914d816",
+      "Ai Interactive.01": "c6e60425cba78cf20a0aba92cb35d300d792494e",
+      "Ai Interactive.05": "c125c33a1b9bfa95c5636e484e3c7bcbcb472fab",
+      "Ai Interactive.10": "973eb4394e7a29c7dc27d13e44e73445d1f608a2",
+      "Ai Interactive.15": "9e59c08758a2ab76e30b627d0c04beccba93611f",
+      "Ai Interactive.20": "1d6dd5907e8bf1b429684aa3cad8a930a8c80ee8",
+      "Ai Interactive.25": "d50ab663d84d32e2d697d58275298d03cb42a07e",
+      "Ai Interactive.30": "d512d6d188e3129d96ccd794a930d5d4815e340a",
+      "Ai Interactive.35": "4b531c1504d3073bbc93a7b514c94e034356e4b3",
+      "Ai Interactive.40": "c0518a15f6f73dc3717274b0e816c39212065cf2",
+      "Ai Interactive.45": "1e9f2fc11ddcb14f43afc00001030979609ce19d",
+      "Ai Interactive.50": "6ee2e39fc6700b5133648427815d0206ac28f70f",
+      "Ai Interactive.60": "587febb2b0d69ede783cdf799663659f82570a86",
+      "Ai Interactive.70": "866ec381d39619d6d7cb49a9c509670593cd4267",
+      "Ai Interactive.75": "bc0b921c1b00f15be04e5aff3c14168d74fd49ff",
+      "Ai Interactive.80": "e713fbafab6616d5563721ca9685ee19d3d584ed",
+      "Ai Interactive.90": "1feea85b4169671d05af51785135e813170de1c7",
+      "Ai Interactive.100": "e48df3082435fbc57cc31463ed1c33d4ce217955"
     },
     "$figmaModeId": "114:3",
     "$figmaCollectionId": "VariableCollectionId:114:573"
@@ -1224,7 +1241,11 @@
       "Temporary.Border.Unread": "2206f452eafd2e883ac73e14672fd790f85405da",
       "Background.Container.Misc.Cloud": "74a56a66a589d0df2e479114fefce5d4cc52f95f",
       "Background.Container.Misc.Spruce": "265e27ec47e282f2f6c7dd4a676ed21945d6b400",
-      "Background.Container.Misc.Spring": "4a72ab97a632970c87cf6b0c068361b13d32bc66"
+      "Background.Container.Misc.Spring": "4a72ab97a632970c87cf6b0c068361b13d32bc66",
+      "Status.Error.Critical Light": "6505ed8c1a574e1bdeab577cfb3ec7695417d548",
+      "Status.Error.Critical Dark": "78eed0adb949d18f09385bc3050cf1fd4e29a3db",
+      "🆕 Border.Level.Default": "ae0435bf982deaad1d5094c1ce175471d76940e1",
+      "-Text.Status.Informational": "777074df1307abbed2cb7eb6d16f611bb15cbf19"
     },
     "$figmaModeId": "114:4",
     "$figmaCollectionId": "VariableCollectionId:114:768"
@@ -2096,7 +2117,11 @@
       "Temporary.Border.Unread": "2206f452eafd2e883ac73e14672fd790f85405da",
       "Background.Container.Misc.Cloud": "74a56a66a589d0df2e479114fefce5d4cc52f95f",
       "Background.Container.Misc.Spruce": "265e27ec47e282f2f6c7dd4a676ed21945d6b400",
-      "Background.Container.Misc.Spring": "4a72ab97a632970c87cf6b0c068361b13d32bc66"
+      "Background.Container.Misc.Spring": "4a72ab97a632970c87cf6b0c068361b13d32bc66",
+      "Status.Error.Critical Light": "6505ed8c1a574e1bdeab577cfb3ec7695417d548",
+      "Status.Error.Critical Dark": "78eed0adb949d18f09385bc3050cf1fd4e29a3db",
+      "🆕 Border.Level.Default": "ae0435bf982deaad1d5094c1ce175471d76940e1",
+      "-Text.Status.Informational": "777074df1307abbed2cb7eb6d16f611bb15cbf19"
     },
     "$figmaModeId": "13995:1",
     "$figmaCollectionId": "VariableCollectionId:114:768"
@@ -2968,7 +2993,11 @@
       "Temporary.Border.Unread": "2206f452eafd2e883ac73e14672fd790f85405da",
       "Background.Container.Misc.Cloud": "74a56a66a589d0df2e479114fefce5d4cc52f95f",
       "Background.Container.Misc.Spruce": "265e27ec47e282f2f6c7dd4a676ed21945d6b400",
-      "Background.Container.Misc.Spring": "4a72ab97a632970c87cf6b0c068361b13d32bc66"
+      "Background.Container.Misc.Spring": "4a72ab97a632970c87cf6b0c068361b13d32bc66",
+      "Status.Error.Critical Light": "6505ed8c1a574e1bdeab577cfb3ec7695417d548",
+      "Status.Error.Critical Dark": "78eed0adb949d18f09385bc3050cf1fd4e29a3db",
+      "🆕 Border.Level.Default": "ae0435bf982deaad1d5094c1ce175471d76940e1",
+      "-Text.Status.Informational": "777074df1307abbed2cb7eb6d16f611bb15cbf19"
     },
     "$figmaModeId": "18419:1",
     "$figmaCollectionId": "VariableCollectionId:114:768"
