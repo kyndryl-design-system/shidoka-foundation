@@ -1,11 +1,6 @@
 import DocumentationTemplate from './DocumentationTemplate.mdx';
 import { setCustomElementsManifest } from '@storybook/web-components-vite';
 import { withThemeByDataAttribute } from '@storybook/addon-themes';
-import {
-  withDensity,
-  densityGlobalTypes,
-  densityInitialGlobals,
-} from './density.js';
 // import customElements from '../custom-elements.json';
 import { INITIAL_VIEWPORTS } from 'storybook/viewport';
 import { BREAKPOINT_VIEWPORTS } from '../src/common/helpers/breakpoints';
@@ -57,16 +52,7 @@ export default {
     },
   },
 
-  globalTypes: {
-    ...densityGlobalTypes,
-  },
-
-  initialGlobals: {
-    ...densityInitialGlobals,
-  },
-
   decorators: [
-    withDensity,
     withThemeByDataAttribute({
       themes: {
         light: 'light',
