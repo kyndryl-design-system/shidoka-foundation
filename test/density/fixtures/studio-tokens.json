@@ -1,0 +1,204 @@
+{
+  "codeSpacingScale": [
+    0, 2, 4, 8, 12, 16, 24, 32, 40, 48, 64, 72, 80, 96, 120, 128, 144, 160, 192
+  ],
+  "collections": {
+    "density": {
+      "modes": ["comfort", "compact", "dense"],
+      "tokens": {
+        "dashboard-section-gap": {
+          "cssName": "--kd-density-dashboard-section-gap",
+          "figmaPath": "Dashboard/section-gap",
+          "scaleRef": {
+            "comfort": "--kd-spacing-32",
+            "compact": "--kd-spacing-16",
+            "dense": "--kd-spacing-16"
+          },
+          "type": "spacing",
+          "values": {
+            "comfort": "32px",
+            "compact": "16px",
+            "dense": "16px"
+          }
+        },
+        "dashboard-widget-gap": {
+          "cssName": "--kd-density-dashboard-widget-gap",
+          "figmaPath": "Dashboard/widget-gap",
+          "scaleRef": {
+            "comfort": "--kd-spacing-32",
+            "compact": "--kd-spacing-16",
+            "dense": "--kd-spacing-16"
+          },
+          "type": "spacing",
+          "values": {
+            "comfort": "32px",
+            "compact": "16px",
+            "dense": "16px"
+          }
+        },
+        "density-l": {
+          "cssName": "--kd-density-l",
+          "figmaPath": "density-L",
+          "scaleRef": {
+            "comfort": "--kd-spacing-24",
+            "compact": "--kd-spacing-16",
+            "dense": "--kd-spacing-8"
+          },
+          "type": "spacing",
+          "values": {
+            "comfort": "24px",
+            "compact": "16px",
+            "dense": "8px"
+          }
+        },
+        "density-m": {
+          "cssName": "--kd-density-m",
+          "figmaPath": "density-M",
+          "scaleRef": {
+            "comfort": "--kd-spacing-16",
+            "compact": "--kd-spacing-8",
+            "dense": "--kd-spacing-4"
+          },
+          "type": "spacing",
+          "values": {
+            "comfort": "16px",
+            "compact": "8px",
+            "dense": "4px"
+          }
+        },
+        "density-s": {
+          "cssName": "--kd-density-s",
+          "figmaPath": "density-S",
+          "scaleRef": {
+            "comfort": "--kd-spacing-12",
+            "compact": "--kd-spacing-8",
+            "dense": "--kd-spacing-4"
+          },
+          "type": "spacing",
+          "values": {
+            "comfort": "12px",
+            "compact": "8px",
+            "dense": "4px"
+          }
+        },
+        "density-xs": {
+          "cssName": "--kd-density-xs",
+          "figmaPath": "density-XS",
+          "scaleRef": {
+            "comfort": "--kd-spacing-8",
+            "compact": "--kd-spacing-4",
+            "dense": "--kd-spacing-4"
+          },
+          "type": "spacing",
+          "values": {
+            "comfort": "8px",
+            "compact": "4px",
+            "dense": "4px"
+          }
+        },
+        "density-xxs": {
+          "cssName": "--kd-density-xxs",
+          "figmaPath": "density-XXS",
+          "scaleRef": {
+            "comfort": "--kd-spacing-4",
+            "compact": "--kd-spacing-2",
+            "dense": "--kd-spacing-2"
+          },
+          "type": "spacing",
+          "values": {
+            "comfort": "4px",
+            "compact": "2px",
+            "dense": "2px"
+          }
+        },
+        "page-section-gap-l": {
+          "cssName": "--kd-density-page-section-gap-l",
+          "figmaPath": "Page/section-gap-L",
+          "scaleRef": {
+            "comfort": "--kd-spacing-32",
+            "compact": "--kd-spacing-16",
+            "dense": "--kd-spacing-8"
+          },
+          "type": "spacing",
+          "values": {
+            "comfort": "32px",
+            "compact": "16px",
+            "dense": "8px"
+          }
+        },
+        "page-section-gap-m": {
+          "cssName": "--kd-density-page-section-gap-m",
+          "figmaPath": "Page/section-gap-M",
+          "scaleRef": {
+            "comfort": "--kd-spacing-16",
+            "compact": "--kd-spacing-8",
+            "dense": "--kd-spacing-8"
+          },
+          "type": "spacing",
+          "values": {
+            "comfort": "16px",
+            "compact": "8px",
+            "dense": "8px"
+          }
+        },
+        "subtitle": {
+          "cssName": "--kd-density-subtitle-display",
+          "figmaPath": "Subtitle",
+          "type": "boolean",
+          "values": {
+            "comfort": true,
+            "compact": false,
+            "dense": false
+          }
+        }
+      }
+    },
+    "grid": {
+      "modes": ["comfort", "compact"],
+      "note": "Export has no Dense grid set. Decision D-004: Dense uses Compact grid values. Stage 1 derives dense from compact; Stage 0 must confirm from Dense template frames.",
+      "tokens": {
+        "gutter": {
+          "cssName": "--kd-grid-gap (overridden in compact and dense only)",
+          "figmaPath": "Gutter",
+          "scaleRef": {
+            "comfort": "--kd-spacing-32",
+            "compact": "--kd-spacing-16"
+          },
+          "type": "spacing",
+          "values": {
+            "comfort": "32px",
+            "compact": "16px"
+          }
+        },
+        "offset": {
+          "cssName": null,
+          "figmaPath": "Offset",
+          "type": "number",
+          "values": {
+            "comfort": "88px",
+            "compact": "88px"
+          }
+        },
+        "width": {
+          "cssName": null,
+          "figmaPath": "Width",
+          "type": "number",
+          "values": {
+            "comfort": "96px",
+            "compact": "96px"
+          }
+        }
+      }
+    }
+  },
+  "figmaSpacerScale": [
+    2, 4, 6, 8, 12, 16, 18, 24, 32, 40, 48, 64, 72, 80, 96, 120
+  ],
+  "modes": ["comfort", "compact", "dense"],
+  "source": {
+    "collections": ["Density", "Grid"],
+    "commit": "d4d7559e68aa2a2f9ca2ffd4df0eb42cb34834fb",
+    "exporter": "Token Studio",
+    "repo": "shidoka-foundation"
+  }
+}

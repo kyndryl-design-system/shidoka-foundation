@@ -1,0 +1,94 @@
+{
+  "Height": {
+    "height-XXS": {
+      "$type": "number",
+      "$value": 20
+    },
+    "height-XS": {
+      "$type": "number",
+      "$value": 24
+    },
+    "height-S": {
+      "$type": "number",
+      "$value": 32
+    },
+    "height-M": {
+      "$type": "number",
+      "$value": 48
+    },
+    "height-L": {
+      "$type": "number",
+      "$value": 56
+    },
+    "height-XL": {
+      "$type": "number",
+      "$value": 72
+    }
+  },
+  "Font": {
+    "font-L": {
+      "$type": "number",
+      "$value": 24
+    },
+    "font-M": {
+      "$type": "number",
+      "$value": 20
+    },
+    "font-S": {
+      "$type": "number",
+      "$value": 16
+    },
+    "font-XS": {
+      "$type": "number",
+      "$value": 14
+    },
+    "font-XXS": {
+      "$type": "number",
+      "$value": 12
+    }
+  },
+  "Icon": {
+    "icon-L": {
+      "$type": "number",
+      "$value": 32
+    },
+    "icon-M": {
+      "$type": "number",
+      "$value": 24
+    },
+    "icon-S": {
+      "$type": "number",
+      "$value": 16
+    },
+    "Icon-XS": {
+      "$type": "number",
+      "$value": 14
+    },
+    "icon-XXS": {
+      "$type": "number",
+      "$value": 12
+    }
+  },
+  "Radius": {
+    "radius-L": {
+      "$type": "number",
+      "$value": 16
+    },
+    "radius-M": {
+      "$type": "number",
+      "$value": 8
+    },
+    "radius-S": {
+      "$type": "number",
+      "$value": 6
+    },
+    "radius-XS": {
+      "$type": "number",
+      "$value": 4
+    },
+    "radius-XXS": {
+      "$type": "number",
+      "$value": 2
+    }
+  }
+}

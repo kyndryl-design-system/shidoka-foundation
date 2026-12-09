@@ -1,0 +1,72 @@
+{
+  "Card": {
+    "Card Border-color Clickable": {
+      "$type": "color",
+      "$value": "{Border.Level.Secondary}"
+    },
+    "Card Padding": {
+      "$type": "number",
+      "$value": "{Spacer.Spacer One}"
+    },
+    "Card Border-width": {
+      "$type": "number",
+      "$value": "{Border.Border M}"
+    },
+    "Card Corner": {
+      "$type": "number",
+      "$value": "{Corner.Corner L}"
+    }
+  },
+  "Show Date": {
+    "$type": "boolean",
+    "$value": "false"
+  },
+  "Tag": {
+    "Radius": {
+      "$type": "number",
+      "$value": 4
+    },
+    "Horizontal Padding": {
+      "$type": "number",
+      "$value": 8
+    },
+    "Icon Padding": {
+      "$type": "number",
+      "$value": 2
+    },
+    "Vertical padding": {
+      "$type": "number",
+      "$value": 4
+    },
+    "Content Padding": {
+      "$type": "number",
+      "$value": 2
+    },
+    "Border": {
+      "$type": "number",
+      "$value": 0.5
+    }
+  },
+  "Badge": {
+    "Radius": {
+      "$type": "number",
+      "$value": 16
+    },
+    "Border": {
+      "$type": "number",
+      "$value": 0.5
+    },
+    "Horizontal Padding": {
+      "$type": "number",
+      "$value": 8
+    },
+    "Vertical padding": {
+      "$type": "number",
+      "$value": 4
+    },
+    "Content Padding": {
+      "$type": "number",
+      "$value": 4
+    }
+  }
+}
