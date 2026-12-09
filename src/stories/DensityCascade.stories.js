@@ -29,46 +29,28 @@ import { expect } from 'storybook/test';
 
 import { densityStyles } from '../common/density';
 import variablesCss from '../scss/variables/index.scss?inline';
+import studioTokens from '../../test/density/fixtures/studio-tokens.json';
 
 const ATTR = 'data-kd-density';
 const MODES = ['comfort', 'compact', 'dense'];
 
 /** Spacing scale step (`--kd-spacing-N`) of each density token, per mode. */
-const SCALE = {
-  comfort: {
-    xxs: 4,
-    xs: 8,
-    s: 12,
-    m: 16,
-    l: 24,
-    'dashboard-widget-gap': 32,
-    'dashboard-section-gap': 32,
-    'page-section-gap-l': 32,
-    'page-section-gap-m': 16,
-  },
-  compact: {
-    xxs: 2,
-    xs: 4,
-    s: 8,
-    m: 8,
-    l: 8,
-    'dashboard-widget-gap': 16,
-    'dashboard-section-gap': 16,
-    'page-section-gap-l': 16,
-    'page-section-gap-m': 8,
-  },
-  dense: {
-    xxs: 2,
-    xs: 4,
-    s: 4,
-    m: 4,
-    l: 8,
-    'dashboard-widget-gap': 16,
-    'dashboard-section-gap': 16,
-    'page-section-gap-l': 8,
-    'page-section-gap-m': 8,
-  },
-};
+// Expected values per mode, in px, from the same Figma-extracted fixture the
+// unit tests use (test/density/fixtures/studio-tokens.json, a copy of Studio's
+// density-rollout/figma/tokens.json). A token change is updated in one place.
+const SCALE = Object.fromEntries(
+  ['comfort', 'compact', 'dense'].map((mode) => [
+    mode,
+    Object.fromEntries(
+      Object.values(studioTokens.collections.density.tokens)
+        .filter((t) => t.type === 'spacing')
+        .map((t) => [
+          t.cssName.replace('--kd-density-', ''),
+          parseInt(t.values[mode], 10),
+        ])
+    ),
+  ])
+);
 
 // --- helpers ---------------------------------------------------------------
 
