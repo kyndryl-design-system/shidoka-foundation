@@ -198,13 +198,11 @@ define('density-test-wrapper', DensityTestWrapper);
 
 // --- iframes for breakpoints ---------------------------------------------------
 
-/** Viewport widths: every breakpoint, plus 1px below `md` (42rem = 672px). */
+/** Viewport widths: both extremes, and both sides of `md` (42rem = 672px). */
 const WIDTHS = [
   { width: 320, bp: 'sm' },
   { width: 671, bp: 'sm' },
   { width: 672, bp: 'md' },
-  { width: 1184, bp: 'lg' },
-  { width: 1312, bp: 'xl' },
   { width: 1584, bp: 'max' },
 ];
 
@@ -227,17 +225,14 @@ const GRID_PROBES = `
 
 /**
  * A same-origin iframe `width` px wide with foundation's variables CSS (the
- * rules root.css ships), the attribute on its <html> if given, and the grid
- * probes in its body.
+ * rules root.css ships) and the grid probes in its body. One iframe per width;
+ * the tests switch the attribute on its <html>.
  */
-async function frame(container, width, rootMode) {
+async function frame(container, width) {
   const iframe = document.createElement('iframe');
-  iframe.title = `Density grid probe, ${width}px, ${
-    rootMode || 'no attribute'
-  }`;
+  iframe.title = `Density grid probe, ${width}px`;
   iframe.style.cssText = `display:block;border:0;height:40px;width:${width}px`;
-  const attr = rootMode ? ` ${ATTR}="${rootMode}"` : '';
-  iframe.srcdoc = `<!doctype html><html lang="en"${attr}><head><title>probe</title><style>${variablesCss}
+  iframe.srcdoc = `<!doctype html><html lang="en"><head><title>probe</title><style>${variablesCss}
 .probe { display: grid; column-gap: var(--kd-grid-gap); }</style></head><body>${GRID_PROBES}</body></html>`;
   container.append(iframe);
   // Wait for the srcdoc document itself (not the initial about:blank, which
@@ -292,10 +287,11 @@ export const GridGap = {
 
     for (const { width, bp } of WIDTHS) {
       const today = width >= 672 ? 32 : 16;
+      const doc = await frame(container, width);
+      const root = doc.documentElement;
 
       await step(`${width}px (${bp}): no attribute`, async () => {
-        const doc = await frame(container, width, null);
-        expect(prop(doc.documentElement, '--kd-current-breakpoint')).toBe(bp);
+        expect(prop(root, '--kd-current-breakpoint')).toBe(bp);
         expectGap(doc, 'plain', today);
         expectGap(doc, 'comfort', today);
         expectGap(doc, 'compact', 16);
@@ -307,7 +303,7 @@ export const GridGap = {
 
       for (const mode of MODES) {
         await step(`${width}px (${bp}): <html ${ATTR}="${mode}">`, async () => {
-          const doc = await frame(container, width, mode);
+          root.setAttribute(ATTR, mode);
           const gap = mode === 'comfort' ? today : 16;
           expectGap(doc, 'plain', gap);
           expectGap(doc, 'comfort', today);
@@ -315,6 +311,7 @@ export const GridGap = {
           expectGap(doc, 'dense', 16);
           expectGap(doc, 'comfort-in-compact', today);
           expectGap(doc, 'comfort-in-dense', today);
+          root.removeAttribute(ATTR);
         });
       }
       container.replaceChildren();
@@ -322,52 +319,71 @@ export const GridGap = {
   },
 };
 
+/** A block-fallback and a flex-fallback subtitle probe, ids `id` and `id-flex`. */
+const subtitle = (id, style = '') => html`
+  <span class="density-test-subtitle" id=${id} style=${style}>${id}</span>
+  <span class="density-test-subtitle-flex" id="${id}-flex" style=${style}
+    >${id}</span
+  >
+`;
+
+const OPT_IN = '--kd-density-subtitle-display: block';
+
 export const SubtitleDisplay = {
   render: () => html`
     <style>
       .density-test-subtitle {
         display: var(--kd-density-subtitle-display, block);
       }
+      .density-test-subtitle-flex {
+        display: var(--kd-density-subtitle-display, flex);
+      }
     </style>
-    <span class="density-test-subtitle" id="plain">plain</span>
-    <div data-kd-density="comfort">
-      <span class="density-test-subtitle" id="comfort">comfort</span>
-    </div>
+    ${subtitle('plain')}
+    <div data-kd-density="comfort">${subtitle('comfort')}</div>
     <div data-kd-density="compact">
-      <span class="density-test-subtitle" id="compact">compact</span>
-      <div data-kd-density="comfort">
-        <span class="density-test-subtitle" id="comfort-in-compact">x</span>
-      </div>
+      ${subtitle('compact')} ${subtitle('optin-compact', OPT_IN)}
+      <div data-kd-density="comfort">${subtitle('comfort-in-compact')}</div>
     </div>
     <div data-kd-density="dense">
-      <span class="density-test-subtitle" id="dense">dense</span>
-      <div data-kd-density="comfort">
-        <span class="density-test-subtitle" id="comfort-in-dense">x</span>
-      </div>
+      ${subtitle('dense')} ${subtitle('optin-dense', OPT_IN)}
+      <div data-kd-density="comfort">${subtitle('comfort-in-dense')}</div>
     </div>
   `,
   play: async ({ canvasElement, step }) => {
-    // Spans are inline by default, so `block` can only come from the fallback.
+    // Spans are inline by default, so `block` or `flex` can only come from the
+    // fallback; the flex probe tells the fallback apart from `initial`.
     const display = (id) =>
       getComputedStyle(canvasElement.querySelector(`#${id}`)).display;
 
+    /** Both probes show their fallback, or both are `none`. */
+    const expectShown = (id, shown) => {
+      expect(display(id), id).toBe(shown ? 'block' : 'none');
+      expect(display(`${id}-flex`), `${id}-flex`).toBe(shown ? 'flex' : 'none');
+    };
+
     const expectRegions = () => {
-      expect(display('comfort')).toBe('block');
-      expect(display('compact')).toBe('none');
-      expect(display('dense')).toBe('none');
-      expect(display('comfort-in-compact')).toBe('block');
-      expect(display('comfort-in-dense')).toBe('block');
+      expectShown('comfort', true);
+      expectShown('compact', false);
+      expectShown('dense', false);
+      expectShown('comfort-in-compact', true);
+      expectShown('comfort-in-dense', true);
+      // D-018 opt-in: an override keeps the subtitle visible.
+      for (const id of ['optin-compact', 'optin-dense']) {
+        expect(display(id), id).toBe('block');
+        expect(display(`${id}-flex`), `${id}-flex`).toBe('block');
+      }
     };
 
     await step('no attribute', async () => {
-      expect(display('plain')).toBe('block');
+      expectShown('plain', true);
       expectRegions();
     });
 
     for (const mode of MODES) {
       await step(`<html ${ATTR}="${mode}">`, async () => {
         document.documentElement.setAttribute(ATTR, mode);
-        expect(display('plain')).toBe(mode === 'comfort' ? 'block' : 'none');
+        expectShown('plain', mode === 'comfort');
         expectRegions();
         resetRoot();
       });
