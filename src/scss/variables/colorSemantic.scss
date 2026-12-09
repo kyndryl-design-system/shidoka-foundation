@@ -553,6 +553,8 @@
   --kd-color-status-error-dark: light-dark(var(--kd-color-rag-error-110), var(--kd-color-rag-error-20));
   --kd-color-status-error-accent: light-dark(var(--kd-color-misc-red-light), var(--kd-color-misc-red-80));
   --kd-color-status-error-foreground: light-dark(var(--kd-color-rag-error-100), var(--kd-color-neutral-white));
+  --kd-color-status-error-critical-light: light-dark(var(--kd-color-rag-critical-20), var(--kd-color-rag-critical-20));
+  --kd-color-status-error-critical-dark: light-dark(var(--kd-color-rag-critical-100), var(--kd-color-rag-critical-100));
   --kd-color-status-success-light: light-dark(var(--kd-color-rag-success-20), var(--kd-color-rag-success-20));
   --kd-color-status-success-dark: light-dark(var(--kd-color-rag-success-100), var(--kd-color-rag-success-100));
   --kd-color-status-success-accent: light-dark(var(--kd-color-rag-success-10), var(--kd-color-misc-green-60));
@@ -858,6 +860,8 @@
   --kd-color-temporary-background-unread: light-dark(var(--kd-color-spruce-15), var(--kd-color-spruce-90));
   --kd-color-temporary-border-read: light-dark(var(--kd-color-interactive-3), var(--kd-color-interactive-107));
   --kd-color-temporary-border-unread: light-dark(var(--kd-color-spruce-30), var(--kd-color-spruce-60));
+  --kd-color-🆕-border-level-default: light-dark(var(--kd-color-dark-stone-50), var(--kd-color-cool-gray-40));
+  --kd-color--text-status-informational: light-dark(var(--kd-color-misc-blue-dark), var(--kd-color-misc-blue-dark));
   --kd-color-tags-background-blue: light-dark(var(--kd-color-rag-information-20), var(--kd-color-rag-information-20));
   --kd-color-tags-background-warning: light-dark(var(--kd-color-rag-warning-20), var(--kd-color-rag-warning-20));
   --kd-color-tags-background-success: light-dark(var(--kd-color-rag-success-20), var(--kd-color-rag-success-20));

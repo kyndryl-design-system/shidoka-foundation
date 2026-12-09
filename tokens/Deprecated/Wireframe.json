@@ -281,63 +281,108 @@
   "Ai Interactive": {
     "10": {
       "$type": "color",
-      "$value": "#d4d4e8"
+      "$value": "#d4d4e8",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "15": {
       "$type": "color",
-      "$value": "#bbbbdb"
+      "$value": "#bbbbdb",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "20": {
       "$type": "color",
-      "$value": "#a2a2ce"
+      "$value": "#a2a2ce",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "25": {
       "$type": "color",
-      "$value": "#8988c0"
+      "$value": "#8988c0",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "30": {
       "$type": "color",
-      "$value": "#706fb3"
+      "$value": "#706fb3",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "35": {
       "$type": "color",
-      "$value": "#5756a6"
+      "$value": "#5756a6",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "40": {
       "$type": "color",
-      "$value": "#484786"
+      "$value": "#484786",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "45": {
       "$type": "color",
-      "$value": "#403f74"
+      "$value": "#403f74",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "50": {
       "$type": "color",
-      "$value": "#373662"
+      "$value": "#373662",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "60": {
       "$type": "color",
-      "$value": "#2f2e50"
+      "$value": "#2f2e50",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "70": {
       "$type": "color",
-      "$value": "#26263f"
+      "$value": "#26263f",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "75": {
       "$type": "color",
-      "$value": "#1a1924"
+      "$value": "#1a1924",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "80": {
       "$type": "color",
-      "$value": "#15151b"
+      "$value": "#15151b",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "90": {
       "$type": "color",
-      "$value": "#121219"
+      "$value": "#121219",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "100": {
       "$type": "color",
-      "$value": "#0e0e17"
+      "$value": "#0e0e17",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "Shadow": {
       "Light": {
@@ -384,7 +429,10 @@
     "Opaque": {
       "45-75Pct": {
         "$type": "color",
-        "$value": "#403f74bf"
+        "$value": "#403f74bf",
+        "$extensions": {
+          "com.figma.scopes": []
+        }
       },
       "40-40Pct": {
         "$type": "color",
@@ -396,20 +444,32 @@
       },
       "45-5Pct": {
         "$type": "color",
-        "$value": "#403f741a"
+        "$value": "#403f741a",
+        "$extensions": {
+          "com.figma.scopes": []
+        }
       },
       "45-50Pct": {
         "$type": "color",
-        "$value": "#403f7480"
+        "$value": "#403f7480",
+        "$extensions": {
+          "com.figma.scopes": []
+        }
       }
     },
     "05": {
       "$type": "color",
-      "$value": "#e1e1ef"
+      "$value": "#e1e1ef",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     },
     "01": {
       "$type": "color",
-      "$value": "#f5f5fa"
+      "$value": "#f5f5fa",
+      "$extensions": {
+        "com.figma.scopes": []
+      }
     }
   },
   "Data Viz": {

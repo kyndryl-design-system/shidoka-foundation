@@ -318,20 +318,94 @@ function additionsOnly(oldCss: string, newCss: string) {
   return { missing: oldTokens.slice(i), added };
 }
 
-describe('root.css changes by additions only (vs published 2.8.22)', () => {
+describe('root.css compatibility with published 2.8.22', () => {
   const published = readFileSync(
     path.join(here, 'fixtures/root-2.8.22.published.css.txt'),
     'utf8'
   );
-  const densityCompressed = compileDensity('compressed');
+  const density = normalise(compileDensity('compressed'));
+  const paletteAdditions = [
+    '--kd-color-ai-interactive-10: #d4d4e8',
+    '--kd-color-ai-interactive-15: #bbbbdb',
+    '--kd-color-ai-interactive-20: #a2a2ce',
+    '--kd-color-ai-interactive-25: #8988c0',
+    '--kd-color-ai-interactive-30: #706fb3',
+    '--kd-color-ai-interactive-35: #5756a6',
+    '--kd-color-ai-interactive-40: #484786',
+    '--kd-color-ai-interactive-45: #403f74',
+    '--kd-color-ai-interactive-50: #373662',
+    '--kd-color-ai-interactive-60: #2f2e50',
+    '--kd-color-ai-interactive-70: #26263f',
+    '--kd-color-ai-interactive-75: #1a1924',
+    '--kd-color-ai-interactive-80: #15151b',
+    '--kd-color-ai-interactive-90: #121219',
+    '--kd-color-ai-interactive-100: #0e0e17',
+    '--kd-color-ai-interactive-01: #f5f5fa',
+    '--kd-color-ai-interactive-05: #e1e1ef',
+  ];
+  const semanticAdditions = [
+    '--kd-color-status-error-critical-light: light-dark(var(--kd-color-rag-critical-20), var(--kd-color-rag-critical-20))',
+    '--kd-color-status-error-critical-dark: light-dark(var(--kd-color-rag-critical-100), var(--kd-color-rag-critical-100))',
+    '--kd-color-🆕-border-level-default: light-dark(var(--kd-color-dark-stone-50), var(--kd-color-cool-gray-40))',
+    '--kd-color--text-status-informational: light-dark(var(--kd-color-misc-blue-dark), var(--kd-color-misc-blue-dark))',
+  ];
 
-  it('root.css compiled from src keeps every published token in order, and adds only density', () => {
-    const { missing, added } = additionsOnly(
-      published,
-      compile('src/scss/root.scss', 'compressed')
+  function removeExpectedColors(
+    css: string,
+    firstProperty: string,
+    expected: string[]
+  ) {
+    const selector = ':root{';
+    const rule = css.indexOf(selector + firstProperty + ':');
+    expect(
+      rule,
+      `Missing color rule starting with ${firstProperty}`
+    ).toBeGreaterThanOrEqual(0);
+    const start = rule + selector.length;
+    const end = css.indexOf('}', start);
+    const declarations = css.slice(start, end).split(';');
+    expect(
+      declarations.filter((declaration) => expected.includes(declaration)),
+      `Expected color additions in the rule starting with ${firstProperty}`
+    ).toEqual(expected);
+
+    // Rejoin the rule so the last declaration keeps Sass's omitted semicolon.
+    const retained = declarations.filter(
+      (declaration) => !expected.includes(declaration)
     );
-    expect(missing).toEqual([]);
-    expect(added.join('')).toBe(densityCompressed);
+    return css.slice(0, start) + retained.join(';') + css.slice(end);
+  }
+
+  function expectCompatibleRootCss(css: string) {
+    const withoutPalette = removeExpectedColors(
+      css,
+      '--kd-color-neutral-black',
+      paletteAdditions
+    );
+    const withoutNewColors = removeExpectedColors(
+      withoutPalette,
+      '--kd-color-background-container-default',
+      semanticAdditions
+    );
+    const { missing, added } = additionsOnly(published, withoutNewColors);
+    expect(
+      missing[0],
+      'First missing or changed published CSS token'
+    ).toBeUndefined();
+    const mismatch = density.findIndex(
+      (token, index) => token !== added[index]
+    );
+    if (mismatch !== -1) {
+      expect(
+        added[mismatch],
+        'First missing or changed density CSS token'
+      ).toBe(density[mismatch]);
+    }
+    expect(added[density.length], 'First extra CSS addition').toBeUndefined();
+  }
+
+  it('root.css compiled from src preserves published CSS and adds the expected colors and density', () => {
+    expectCompatibleRootCss(compile('src/scss/root.scss', 'compressed'));
   });
 
   const built = fromRepo('dist/css/root.css');
@@ -342,14 +416,7 @@ describe('root.css changes by additions only (vs published 2.8.22)', () => {
     );
   it.skipIf(!hasBuilt)(
     'dist/css/root.css (npm run build) too [skipped when dist is absent: run npm run build]',
-    () => {
-      const { missing, added } = additionsOnly(
-        published,
-        readFileSync(built, 'utf8')
-      );
-      expect(missing).toEqual([]);
-      expect(added.join('')).toBe(densityCompressed);
-    }
+    () => expectCompatibleRootCss(readFileSync(built, 'utf8'))
   );
 
   it('detects a removed or changed token', () => {
