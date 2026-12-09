@@ -1,0 +1,10 @@
+{
+  "Padding": {
+    "$type": "number",
+    "$value": 16
+  },
+  "Margin": {
+    "$type": "number",
+    "$value": 16
+  }
+}

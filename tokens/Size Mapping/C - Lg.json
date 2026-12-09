@@ -1,25 +1,55 @@
 {
   "Full": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "WIDTH_HEIGHT"
+      ]
+    },
     "$type": "number",
     "$value": "{Center-Aligned - Lg.Full Width}"
   },
   "Two-Third": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "WIDTH_HEIGHT"
+      ]
+    },
     "$type": "number",
     "$value": "{Center-Aligned - Lg.Two-Third}"
   },
   "One-Third": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "WIDTH_HEIGHT"
+      ]
+    },
     "$type": "number",
     "$value": "{Center-Aligned - Lg.Half}"
   },
   "Three-Fourth": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "WIDTH_HEIGHT"
+      ]
+    },
     "$type": "number",
     "$value": "{Center-Aligned - Lg.Two-Third}"
   },
   "Half": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "WIDTH_HEIGHT"
+      ]
+    },
     "$type": "number",
     "$value": "{Center-Aligned - Lg.Half}"
   },
   "One-Fourth": {
+    "$extensions": {
+      "com.figma.scopes": [
+        "WIDTH_HEIGHT"
+      ]
+    },
     "$type": "number",
     "$value": "{Center-Aligned - Lg.One-Third}"
   },

@@ -30,11 +30,5 @@
   "Line Height": {
     "$type": "number",
     "$value": "{spacer-24}"
-  },
-  "Add Item": {
-    "Height": {
-      "$type": "number",
-      "$value": 0
-    }
   }
 }
