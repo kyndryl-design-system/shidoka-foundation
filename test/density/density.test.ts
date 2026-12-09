@@ -344,10 +344,12 @@ describe('root.css compatibility with published 2.8.22', () => {
     '--kd-color-ai-interactive-05: #e1e1ef',
   ];
   const semanticAdditions = [
+    '--kd-color-text-status-informational: light-dark(var(--kd-color-misc-blue-dark), var(--kd-color-misc-blue-dark))',
+    '--kd-color-border-level-default: light-dark(var(--kd-color-dark-stone-50), var(--kd-color-cool-gray-40))',
     '--kd-color-status-error-critical-light: light-dark(var(--kd-color-rag-critical-20), var(--kd-color-rag-critical-20))',
     '--kd-color-status-error-critical-dark: light-dark(var(--kd-color-rag-critical-100), var(--kd-color-rag-critical-100))',
-    '--kd-color-🆕-border-level-default: light-dark(var(--kd-color-dark-stone-50), var(--kd-color-cool-gray-40))',
-    '--kd-color--text-status-informational: light-dark(var(--kd-color-misc-blue-dark), var(--kd-color-misc-blue-dark))',
+    '--kd-color-🆕-border-level-default: light-dark(var(--kd-color-border-level-default), var(--kd-color-border-level-default))',
+    '--kd-color--text-status-informational: light-dark(var(--kd-color-text-status-informational), var(--kd-color-text-status-informational))',
   ];
 
   function removeExpectedColors(
@@ -473,7 +475,7 @@ describe('density generator (build-tokens.js)', () => {
   it('committed outputs are up to date (byte-identical to a fresh run)', () => {
     const { dir, status, stderr } = runGenerator();
     expect(status, stderr).toBe(0);
-    for (const file of GENERATED)
+    for (const file of [...GENERATED, ...COLOUR])
       expect(readFileSync(path.join(dir, file), 'utf8'), file).toBe(
         readFileSync(fromRepo(file), 'utf8')
       );

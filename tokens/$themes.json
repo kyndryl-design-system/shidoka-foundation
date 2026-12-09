@@ -1244,8 +1244,8 @@
       "Background.Container.Misc.Spring": "4a72ab97a632970c87cf6b0c068361b13d32bc66",
       "Status.Error.Critical Light": "6505ed8c1a574e1bdeab577cfb3ec7695417d548",
       "Status.Error.Critical Dark": "78eed0adb949d18f09385bc3050cf1fd4e29a3db",
-      "🆕 Border.Level.Default": "ae0435bf982deaad1d5094c1ce175471d76940e1",
-      "-Text.Status.Informational": "777074df1307abbed2cb7eb6d16f611bb15cbf19"
+      "Border.Level.Default": "ae0435bf982deaad1d5094c1ce175471d76940e1",
+      "Text.Status.Informational": "777074df1307abbed2cb7eb6d16f611bb15cbf19"
     },
     "$figmaModeId": "114:4",
     "$figmaCollectionId": "VariableCollectionId:114:768"
@@ -2120,8 +2120,8 @@
       "Background.Container.Misc.Spring": "4a72ab97a632970c87cf6b0c068361b13d32bc66",
       "Status.Error.Critical Light": "6505ed8c1a574e1bdeab577cfb3ec7695417d548",
       "Status.Error.Critical Dark": "78eed0adb949d18f09385bc3050cf1fd4e29a3db",
-      "🆕 Border.Level.Default": "ae0435bf982deaad1d5094c1ce175471d76940e1",
-      "-Text.Status.Informational": "777074df1307abbed2cb7eb6d16f611bb15cbf19"
+      "Border.Level.Default": "ae0435bf982deaad1d5094c1ce175471d76940e1",
+      "Text.Status.Informational": "777074df1307abbed2cb7eb6d16f611bb15cbf19"
     },
     "$figmaModeId": "13995:1",
     "$figmaCollectionId": "VariableCollectionId:114:768"
@@ -2996,8 +2996,8 @@
       "Background.Container.Misc.Spring": "4a72ab97a632970c87cf6b0c068361b13d32bc66",
       "Status.Error.Critical Light": "6505ed8c1a574e1bdeab577cfb3ec7695417d548",
       "Status.Error.Critical Dark": "78eed0adb949d18f09385bc3050cf1fd4e29a3db",
-      "🆕 Border.Level.Default": "ae0435bf982deaad1d5094c1ce175471d76940e1",
-      "-Text.Status.Informational": "777074df1307abbed2cb7eb6d16f611bb15cbf19"
+      "Border.Level.Default": "ae0435bf982deaad1d5094c1ce175471d76940e1",
+      "Text.Status.Informational": "777074df1307abbed2cb7eb6d16f611bb15cbf19"
     },
     "$figmaModeId": "18419:1",
     "$figmaCollectionId": "VariableCollectionId:114:768"
