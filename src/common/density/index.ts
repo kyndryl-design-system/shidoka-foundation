@@ -48,7 +48,7 @@ export const densityStyles: string = `
   --kd-density-xs: var(--kd-spacing-4);
   --kd-density-s: var(--kd-spacing-8);
   --kd-density-m: var(--kd-spacing-8);
-  --kd-density-l: var(--kd-spacing-8);
+  --kd-density-l: var(--kd-spacing-16);
   --kd-density-dashboard-widget-gap: var(--kd-spacing-16);
   --kd-density-dashboard-section-gap: var(--kd-spacing-16);
   --kd-density-page-section-gap-l: var(--kd-spacing-16);
