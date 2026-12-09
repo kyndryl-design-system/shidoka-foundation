@@ -23,6 +23,7 @@
     "forceConsistentCasingInFileNames": true,
     "noImplicitOverride": true,
     "typeRoots": ["./node_modules/@types"],
+    "types": [],
     "plugins": [
       {
         "name": "ts-lit-plugin",
