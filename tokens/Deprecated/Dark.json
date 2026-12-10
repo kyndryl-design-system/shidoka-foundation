@@ -574,5 +574,212 @@
         }
       }
     }
+  },
+  "text-primary": {
+    "$description": "Compatibility alias for Applications. Use Text/Level/Primary for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Text.Level.Primary}"
+  },
+  "background-primary": {
+    "$description": "Compatibility alias for Applications. Use Background/Menu/State/Hover for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Background.Menu.State.Hover}"
+  },
+  "text-inversed": {
+    "$description": "Compatibility alias for Applications. Use Text/Button/Dark/Primary for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Text.Button.Dark.Primary}"
+  },
+  "background-primary-pressed": {
+    "$description": "Compatibility alias for Applications. Use Background/Menu/State/Pressed for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Background.Menu.State.Pressed}"
+  },
+  "border-focus": {
+    "$description": "Compatibility alias for Applications. Use Border/Variants/Focus for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Border.Variants.Focus}"
+  },
+  "text-link": {
+    "$description": "Compatibility alias for Applications. Use Text/Link/Level/Default for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Text.Link.Level.Default}"
+  },
+  "text-link-hover": {
+    "$description": "Compatibility alias for Applications. Use Text/Link/Level/Hover for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Text.Link.Level.Hover}"
+  },
+  "text-pressed": {
+    "$description": "Compatibility alias for Applications. Use Text/Link/Level/Pressed for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Text.Link.Level.Pressed}"
+  },
+  "text-secondary": {
+    "$description": "Compatibility alias for Applications. Use Text/Level/Secondary for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Text.Level.Secondary}"
+  },
+  "background-hover": {
+    "$description": "Compatibility alias for Applications. Use Background/Button/Ghost/State/Hover for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Background.Button.Ghost.State.Hover}"
+  },
+  "border-subtle": {
+    "$description": "Compatibility alias for Applications. Use Border/Level/Secondary for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Border.Level.Secondary}"
+  },
+  "background-ui-error-subtle": {
+    "$description": "Compatibility alias for Applications. Use Background/Status Buttons/Error/Enabled for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Background.Status Buttons.Error.Enabled}"
+  },
+  "border-variants-interactive": {
+    "$description": "Compatibility alias for Applications. Use Border/Variants/Focus for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Border.Variants.Focus}"
+  },
+  "background-ui-soft": {
+    "$description": "Compatibility alias for Applications. Use Background/Highlight/FIll for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Background.Highlight.FIll}"
+  },
+  "border-button-ai-state-highlight": {
+    "$description": "Compatibility alias for Applications. Use Border/Variants/Ai for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Border.Variants.Ai}"
+  },
+  "border-button-secondary-ai-hover": {
+    "$description": "Compatibility alias for Applications. Use Border/Button/Ai/Secondary/Hover for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Border.Button.Ai.Secondary.Hover}"
+  },
+  "tag-border-error-selected": {
+    "$description": "Compatibility alias for Applications. Use Border/Status Buttons/Information/Low/Selected for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Border.Status Buttons.Information.Low.Selected}"
+  },
+  "text-tertiary": {
+    "$description": "Compatibility alias for Applications. Use Text/Level/Tertiary for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Text.Level.Tertiary}"
+  },
+  "button-tertiary-state-focused": {
+    "$description": "Compatibility alias for Applications. Use Border/Variants/Focus for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Border.Variants.Focus}"
+  },
+  "code-language-javascript": {
+    "$description": "Compatibility alias for Applications. Use Code View/language-javascript for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Code View.language-javascript}"
+  },
+  "code-viewattr-name": {
+    "$description": "Compatibility alias for Applications. Use Code View/attr-name for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Code View.attr-name}"
+  },
+  "background-success": {
+    "$description": "Compatibility alias for Applications. Use Status/Success/Dark for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Status.Success.Dark}"
+  },
+  "coolgray-10": {
+    "$description": "Compatibility alias for Applications. Use Cool Gray/10 for new designs.",
+    "$extensions": {
+      "com.figma.scopes": [],
+      "com.figma.hiddenFromPublishing": true
+    },
+    "$type": "color",
+    "$value": "{Cool Gray.10}"
   }
 }
