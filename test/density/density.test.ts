@@ -440,7 +440,14 @@ describe('root.css compatibility with published 2.8.22', () => {
     );
   it.skipIf(!hasBuilt)(
     'dist/css/root.css (npm run build) too [skipped when dist is absent: run npm run build]',
-    () => expectCompatibleRootCss(readFileSync(built, 'utf8'))
+    () => {
+      const css = readFileSync(built, 'utf8');
+      expect(
+        css.trim() === compile('src/scss/root.scss', 'compressed').trim(),
+        'dist/css/root.css is out of date with src/scss/root.scss. Run `npm run build`, then rerun the tests.'
+      ).toBe(true);
+      expectCompatibleRootCss(css);
+    }
   );
 
   it('detects a removed or changed token', () => {
