@@ -1,5 +1,7 @@
 # Shidoka Foundation
 
+The `agent/` directory is a committed snapshot of the Shidoka agent bundle.
+
 [![Release](https://github.com/kyndryl-design-system/shidoka-foundation/actions/workflows/release.yml/badge.svg)](https://github.com/kyndryl-design-system/shidoka-foundation/actions/workflows/release.yml)
 
 # Contributing to this project
